@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="game.css">
+</head>
+<body class="body" data-mood="idle">
+    <div class="head">
+        <div class="header-nav-row">
+            <button type="button" class="mute-toggle" id="muteToggle" aria-pressed="false" aria-label="Mute sound effects">
+                Sound: ON
+            </button>
+            <button type="button" class="about-nav-btn" id="aboutNavBtn" aria-label="Open About Us page">
+                About Us
+            </button>
+        </div>
+        <div class="head1">Rock Paper Sissors Game</div>
+        <div class="head2">(Get 10 Points To Win)</div>
+    </div>
+
+    <div class="center">
+        <div class="first"></div>
+        <div class="mid">VS</div>
+        <div class="last"></div>
+    </div>
+
+    <section class="start-controls" aria-label="Difficulty and career stats">
+        <div class="difficulty-selector" role="group" aria-label="Select difficulty mode">
+            <button type="button" class="diff-btn" data-mode="easy" aria-pressed="false">Easy</button>
+            <button type="button" class="diff-btn is-active" data-mode="normal" aria-pressed="true">Normal</button>
+            <button type="button" class="diff-btn" data-mode="hard" aria-pressed="false">Hard</button>
+        </div>
+
+        <div class="career-stats" id="startCareerStats">
+            <div>Best Streak: <strong id="statBestStreak">0</strong></div>
+            <div>Wins: <strong id="statTotalWins">0</strong></div>
+            <div>Losses: <strong id="statTotalLosses">0</strong></div>
+        </div>
+    </section>
+
+    <div class="start">
+        <div role="button" tabindex="0" aria-label="Start game">
+            START
+        </div>
+    </div>
+
+    <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+
+    <script src="game.js"></script>
+</body>
+</html>
